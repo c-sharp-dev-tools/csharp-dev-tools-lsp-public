@@ -27,5 +27,4 @@ Each archive contains:
 
 - **LanguageServer/** — Roslyn-based C# language server (self-contained .NET)
 - **DebuggerMono/** — Mono/Unity debug adapter
-- **DevHost/** — Development host for debugger installation, project queries, and test discovery
 - **NotebookHost/** — Interactive C# notebook execution engine
